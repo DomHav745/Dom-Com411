@@ -1,9 +1,21 @@
 def observed_items():
     observations = []
-    for count in range(7):
+    for count in range(5):
         print("Enter an observation")
         observations.append(input())
     return observations
+
+def remove_observations(observations):
+    is_running = True
+        while(is_running):
+            print("Do you wish to remove an observation (yes/no)?")
+            response = input()
+    if (response == "yes"):
+        print("Please enter the observation you wish to remove")
+        observations = input()
+        observations.remove(observation)
+    else:
+        is_running = False
 
 def run():
     print("Counting Observations...")
